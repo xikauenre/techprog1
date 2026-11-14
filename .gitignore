@@ -1,0 +1,7 @@
+build/
+lab1
+*.o
+.DS_Store
+*.exe
+*.dSYM/
+freight.txt
